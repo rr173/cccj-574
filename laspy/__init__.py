@@ -4,6 +4,16 @@ import logging
 
 from . import errors, file, vlrs
 from .copc import Bounds, CopcReader
+from .copc_batch import (
+    AreaReview,
+    BatchCopcReviewer,
+    BatchReviewResult,
+    CopcBatchError,
+    CopcFileRejected,
+    MissingSource,
+    ReviewArea,
+    batch_review,
+)
 from .errors import LaspyException
 from .header import LasHeader
 from .lasdata import LasData

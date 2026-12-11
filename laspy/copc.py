@@ -891,3 +891,19 @@ class CopcReader:
     def __exit__(self, _exc_type, _exc_val, _exc_tb) -> None:
         if self.close_fd:
             self.source.close()
+
+
+# Batch multi-area review interface (one read plan shared by all survey
+# areas, per-area completeness / missing-source reporting).  Imported at the
+# bottom to avoid an import cycle: ``copc_batch`` reuses the COPC VLR classes
+# and geometry helpers defined above.
+from .copc_batch import (  # noqa: E402, F401
+    AreaReview as AreaReview,
+    BatchCopcReviewer as BatchCopcReviewer,
+    BatchReviewResult as BatchReviewResult,
+    CopcBatchError as CopcBatchError,
+    CopcFileRejected as CopcFileRejected,
+    MissingSource as MissingSource,
+    ReviewArea as ReviewArea,
+    batch_review as batch_review,
+)
