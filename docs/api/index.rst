@@ -61,6 +61,7 @@ Submodules
    laspy.compression
    laspy.point.format
    laspy.lasmmap
+   laspy.review_workspace
    laspy.lasappender
    laspy.laswriter
 

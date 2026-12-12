@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- `laspy.review_workspace`: a local, durable, single-process review workspace for
+  uncompressed LAS 1.4 point-format-6 files. Reviewers stage classified/withheld
+  corrections against the immutable source, confirm them as all-or-nothing
+  transactions with write-write conflict detection, register named read-only
+  snapshots, compact accumulated correction data, and recover confirmed commits
+  and snapshots after a crash or power loss.
+
 ## Version 2.7.0 (14/01/2026)
 
 ### Added
